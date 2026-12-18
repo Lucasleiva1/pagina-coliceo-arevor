@@ -1,0 +1,11 @@
+COMO PUBLICAR AREVOR EN NETLIFY (gratis)
+
+1. Entra a https://app.netlify.com/drop  (te pide crear cuenta o iniciar sesion).
+2. Arrastra ESTA CARPETA ENTERA (PUBLICAR-NETLIFY) a la zona que dice "Drag and drop your site folder here"
+   (o arrastra el archivo AREVOR-web.zip).
+3. En unos segundos te da una direccion tipo https://nombre-random.netlify.app
+4. En "Site configuration > Change site name" podes ponerle un nombre, por ejemplo: arevor
+
+PARA ACTUALIZAR (nuevas capturas, tráiler, otro enlace de descarga):
+- Cambia los archivos en la carpeta del proyecto, vuelve a generar esta carpeta
+  y arrastrala de nuevo en la pestaña "Deploys" de tu sitio.

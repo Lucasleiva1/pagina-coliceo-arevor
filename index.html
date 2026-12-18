@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AREVOR — Juego de combate de gladiadores</title>
+  <meta name="description" content="AREVOR es un juego de acción y combate de gladiadores en el Coliseo. Descargá la demo.">
+  <meta name="theme-color" content="#0b0907">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0907'/%3E%3Cpath d='M32 10 L12 54 H20 L32 26 L44 54 H52 Z' fill='%23c9a24a'/%3E%3C/svg%3E">
+
+  <script>document.documentElement.className += ' js';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<a class="saltar" href="#juego">Saltar al contenido</a>
+
+<!-- =============================== MENÚ =============================== -->
+<header class="barra" id="barra">
+  <a class="barra__logo" href="#inicio" data-txt="marca">AREVOR</a>
+
+  <button class="barra__burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="menu" id="menu" aria-label="Secciones">
+    <a href="#inicio" data-sec="inicio">Inicio</a>
+    <a href="#juego" data-sec="juego">El juego</a>
+    <a href="#galeria" data-sec="galeria">Galería</a>
+    <a href="#trailer" data-sec="trailer" data-solo-trailer>Tráiler</a>
+    <a class="boton boton--oro boton--chico menu__demo" href="#demo" data-sec="demo">Descargar demo</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================ 1. INICIO ============================= -->
+<section class="escena" id="inicio" aria-label="Portada">
+  <div class="escena__stage" id="stage">
+
+    <img class="capa capa--fondo"       data-capa="fondo"              data-prof="8"  data-lag="0.28" alt="" fetchpriority="high">
+    <img class="capa capa--estandarte capa--est-izq" data-capa="estandarte" data-prof="14" data-lag="0.16" alt="">
+    <img class="capa capa--estandarte capa--est-der" data-capa="estandarte" data-prof="14" data-lag="0.16" alt="">
+    <img class="capa capa--der"         data-capa="gladiadorDerecha"   data-prof="26" data-lag="0.08" alt="Gladiador con martillo">
+
+    <div class="titulo" data-prof="10" data-lag="0.14">
+      <img class="titulo__laureles" data-capa="laureles" alt="">
+      <h1 class="titulo__logo" data-txt="marca">AREVOR</h1>
+      <p class="titulo__frase" data-txt="portada.frase">LUCHA. SOBREVIVE. CONQUISTA.</p>
+    </div>
+
+    <img class="capa capa--izq"         data-capa="gladiadorIzquierda" data-prof="42" data-lag="0.03" alt="Gladiador con espada y escudo">
+
+    <div class="polvo polvo--1" data-prof="58" data-lag="0"></div>
+    <div class="polvo polvo--2" data-prof="70" data-lag="0"></div>
+
+    <div class="escena__botones">
+      <a class="boton boton--oscuro" href="#trailer" id="btnTrailer" data-solo-trailer>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+        <span data-txt="portada.botonTrailer">VER TRÁILER</span>
+      </a>
+      <a class="boton boton--oro" href="#demo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-txt="portada.botonDemo">DESCARGAR DEMO</span>
+      </a>
+    </div>
+
+    <div class="escena__fundido" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============================ 2. EL JUEGO =========================== -->
+<section class="juego" id="juego" aria-labelledby="juegoTitulo">
+  <div class="juego__contenido">
+    <img class="juego__casco reveal" data-capa="gladiadorCasco" alt="">
+    <div class="juego__texto reveal">
+      <h2 id="juegoTitulo" class="titulo-seccion" data-txt="juego.titulo">¿QUÉ ES AREVOR?</h2>
+      <span class="filete" aria-hidden="true"></span>
+      <p data-txt="juego.texto"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= 3. CARACTERÍSTICAS ======================= -->
+<section class="caract" id="caracteristicas" aria-label="Características">
+  <ul class="caract__lista" id="listaCaract"></ul>
+  <p class="caract__nota" id="notaCaract" data-txt="caracteristicasNota"></p>
+</section>
+
+<!-- ============================ 4. GALERÍA ============================ -->
+<section class="galeria" id="galeria" aria-labelledby="galeriaTitulo">
+  <h2 id="galeriaTitulo" class="titulo-seccion titulo-seccion--centro">GALERÍA</h2>
+  <span class="filete filete--centro" aria-hidden="true"></span>
+  <div class="galeria__tira" id="galeriaTira"></div>
+</section>
+
+<!-- ============================ 5. TRÁILER ============================ -->
+<section class="trailer" id="trailer" aria-labelledby="trailerTitulo" hidden>
+  <h2 id="trailerTitulo" class="titulo-seccion titulo-seccion--centro">TRÁILER</h2>
+  <span class="filete filete--centro" aria-hidden="true"></span>
+  <div class="trailer__marco" id="trailerMarco"></div>
+</section>
+
+<!-- ======================== 6. DESCARGAR DEMO ========================= -->
+<section class="demo" id="demo" aria-labelledby="demoTitulo">
+  <div class="demo__panel reveal">
+    <img class="demo__figura" data-capa="gladiadora" alt="">
+    <div class="demo__cuerpo">
+      <h2 id="demoTitulo" class="titulo-seccion" data-txt="demo.titulo">JUGÁ LA DEMO DE AREVOR</h2>
+      <span class="filete" aria-hidden="true"></span>
+      <p data-txt="demo.texto"></p>
+      <a class="boton boton--oro boton--grande" id="btnDescarga" href="#demo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>DESCARGAR DEMO</span>
+      </a>
+      <p class="demo__pendiente" id="demoPendiente" hidden>El enlace de descarga se habilitará cuando la demo esté publicada.</p>
+      <ul class="demo__datos" id="demoDatos"></ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ PIE DE PÁGINA ========================= -->
+<footer class="pie">
+  <a class="pie__logo" href="#inicio" data-txt="marca">AREVOR</a>
+  <p class="pie__lema" data-txt="lema"></p>
+  <ul class="pie__redes" id="pieRedes"></ul>
+  <p class="pie__copy">© <span id="anio"></span> <span data-txt="marca">AREVOR</span>. Todos los derechos reservados.</p>
+</footer>
+
+<!-- ============================ VISOR DE IMÁGENES ===================== -->
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+  <button class="visor__cerrar" type="button" id="visorCerrar" aria-label="Cerrar">×</button>
+  <button class="visor__flecha visor__flecha--ant" type="button" id="visorAnt" aria-label="Anterior">‹</button>
+  <img class="visor__img" id="visorImg" alt="">
+  <button class="visor__flecha visor__flecha--sig" type="button" id="visorSig" aria-label="Siguiente">›</button>
+</div>
+
+<script src="js/contenido.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
