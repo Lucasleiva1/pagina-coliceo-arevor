@@ -48,10 +48,10 @@ window.AREVOR = {
      o cambiá la ruta. Si el archivo no existe se muestra un espacio
      marcado para reemplazar. Para agregar otra, copiá una línea.        */
   galeria: [
-    { src: "assets/galeria/captura-1.jpg", alt: "Captura de AREVOR 1" },
-    { src: "assets/galeria/captura-2.jpg", alt: "Captura de AREVOR 2" },
-    { src: "assets/galeria/captura-3.jpg", alt: "Captura de AREVOR 3" },
-    { src: "assets/galeria/captura-4.jpg", alt: "Captura de AREVOR 4" }
+    { src: "assets/galeria/captura-1.jpg", alt: "Gladiador frente a un enemigo con martillo en la arena" },
+    { src: "assets/galeria/captura-2.jpg", alt: "Gladiador esquivando un golpe que levanta polvo y escombros" },
+    { src: "assets/galeria/captura-3.jpg", alt: "Gladiador con espada en llamas frente a su rival" },
+    { src: "assets/galeria/captura-4.jpg", alt: "Combate cuerpo a cuerpo con espada en llamas" }
   ],
 
   /* ---------- TRÁILER ------------------------------------------------ */
