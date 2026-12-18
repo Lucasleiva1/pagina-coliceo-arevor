@@ -54,6 +54,14 @@ window.AREVOR = {
     { src: "assets/galeria/captura-4.jpg", alt: "Combate cuerpo a cuerpo con espada en llamas" }
   ],
 
+  /* ---------- GAMEPLAY (video debajo de las capturas) ----------------- */
+  /* Video real del juego. Vacío ("") = el bloque se oculta.              */
+  gameplay: {
+    titulo: "GAMEPLAY",
+    archivo: "assets/video/gameplay.mp4",
+    imagenPrevia: "assets/video/gameplay-portada.jpg"
+  },
+
   /* ---------- TRÁILER ------------------------------------------------ */
   /* Pegá acá el enlace de YouTube o Vimeo, o la ruta a un .mp4.
      Ejemplos:  "https://www.youtube.com/watch?v=XXXXXXXXXXX"

@@ -111,6 +111,23 @@
   $('#visorSig').addEventListener('click', function () { mostrar(indice + 1); });
   visor.addEventListener('click', function (e) { if (e.target === visor) cerrarVisor(); });
 
+  /* -------------------------------------------------------- GAMEPLAY */
+  // Video real del juego, centrado bajo las capturas. No se reproduce solo
+  // y no descarga nada hasta que la persona le da play (preload="none").
+  var gp = C.gameplay || {};
+  if (gp.archivo) {
+    var vid = document.createElement('video');
+    vid.src = gp.archivo;
+    vid.controls = true;
+    vid.preload = 'none';
+    vid.playsInline = true;
+    if (gp.imagenPrevia) vid.poster = gp.imagenPrevia;
+    vid.setAttribute('aria-label', 'Video de gameplay de AREVOR');
+    vid.addEventListener('error', function () { $('#gameplay').hidden = true; });
+    $('#gameplayMarco').appendChild(vid);
+    $('#gameplay').hidden = false;
+  }
+
   /* --------------------------------------------------------- TRÁILER */
   function urlDeVideo(url) {
     var m;

@@ -233,6 +233,12 @@ body.menu-abierto .barra__burger span:nth-child(3) { transform: translateY(-7px)
 .foto--vacia .foto__relleno small { font-family: var(--texto); font-size: 11.5px; letter-spacing: 0; text-transform: none; color: rgba(239, 228, 203, .55); word-break: break-all; font-weight: 400; }
 .foto--vacia:hover, .foto--vacia:focus-visible { transform: none; }
 
+/* Gameplay (video bajo las capturas) */
+.gameplay { max-width: 1040px; margin: clamp(56px, 8vw, 96px) auto 0; padding: 0 clamp(0px, 2vw, 20px); text-align: center; }
+.gameplay__titulo { font-family: var(--titulos); font-weight: 700; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: .12em; text-transform: uppercase; color: var(--oro-claro); }
+.gameplay__marco { position: relative; width: 100%; margin: 30px auto 0; aspect-ratio: 16 / 9; background: #000; border: 2px solid var(--oro-osc); box-shadow: 0 0 0 6px var(--negro), 0 0 0 7px rgba(201, 162, 74, .4), 0 30px 60px rgba(0, 0, 0, .7); }
+.gameplay__marco video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; object-fit: contain; }
+
 /* ------------------------------------------------------- 5. TRÁILER */
 .trailer { background: var(--negro); padding: clamp(46px, 7vw, 90px) clamp(16px, 4vw, 60px); }
 .trailer__marco { position: relative; max-width: 1040px; margin: 40px auto 0; aspect-ratio: 16 / 9; background: #000; border: 2px solid var(--oro-osc); box-shadow: 0 0 0 6px var(--negro), 0 0 0 7px rgba(201, 162, 74, .4), 0 30px 60px rgba(0, 0, 0, .7); }
