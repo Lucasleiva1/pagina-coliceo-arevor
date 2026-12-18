@@ -68,10 +68,10 @@ window.AREVOR = {
   demo: {
     titulo: "JUGÁ LA DEMO DE AREVOR",
     texto: "Descargá la demo y viví la experiencia del Coliseo.",
-    enlace: "https://drive.google.com/drive/folders/1h4Lcy9VYKgJKabnVYQyDnONcGntTl_Tk?usp=sharing",  // ← acá va el enlace o la ruta del archivo de la demo
+    enlace: "https://drive.google.com/uc?export=download&id=1vH3pU57Pv4lGUfNV9f3PT1k2jVaC-Fkk",  // ← acá va el enlace o la ruta del archivo de la demo
                             //   ejemplo: "descargas/AREVOR-Demo.zip"
     plataforma: "PC",       // vacío ("") para ocultarlo
-    version: "",            // ejemplo: "0.1" — vacío = no se muestra
+    version: "1.0.0",       // ejemplo: "0.1" — vacío = no se muestra
     requisitos: ""          // ejemplo: "Windows 10/11 · 8 GB RAM · ..." — vacío = no se muestra
   },
 
