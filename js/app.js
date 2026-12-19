@@ -258,23 +258,24 @@
   var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var stage = $('#stage');
   var capas = $$('[data-prof]');
+  var fuerza = quieto ? 0.5 : 1; // con "menos movimiento" activo en Windows: a la mitad, no apagado
   var tx = 0, ty = 0, mx = 0, my = 0, ultimoScroll = -1, raf = 0, visible = true;
 
   function frame() {
     raf = 0;
-    mx += (tx - mx) * 0.08;
-    my += (ty - my) * 0.08;
+    mx += (tx - mx) * 0.1;
+    my += (ty - my) * 0.1;
     var sc = Math.min(window.scrollY, stage.offsetHeight * 1.2);
     capas.forEach(function (el) {
       var p = +el.getAttribute('data-prof'), lag = +el.getAttribute('data-lag');
-      el.style.transform = 'translate3d(' + (-mx * p).toFixed(2) + 'px,' + (-my * p * 0.5 + sc * lag).toFixed(2) + 'px,0)';
+      el.style.transform = 'translate3d(' + (-mx * p * fuerza).toFixed(2) + 'px,' + ((-my * p * 0.65 + sc * lag) * fuerza).toFixed(2) + 'px,0)';
     });
     ultimoScroll = window.scrollY;
     if (visible && (Math.abs(tx - mx) > 0.002 || Math.abs(ty - my) > 0.002)) pedir();
   }
   function pedir() { if (!raf && visible) raf = requestAnimationFrame(frame); }
 
-  if (!quieto) {
+  {
     stage.addEventListener('pointermove', function (e) {
       if (e.pointerType === 'touch') return;
       var r = stage.getBoundingClientRect();
